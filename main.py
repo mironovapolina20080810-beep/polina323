@@ -8,7 +8,8 @@ def get_menu():
     return (
         "1. Показать задачи\n"
         "2. Добавить задачу\n"
-        "3. Выход"
+        "3. Выход\n"
+        "4. Помощь"
     )
 
 def add_task(tasks, title):
@@ -38,10 +39,17 @@ def run_menu():
             except ValueError as e:
                 print(e)
         elif choice == "3":
-            print("Работа программы завершена.")
+            print("Работа программы успешно завершена. До встречи!")
             break
+        elif choice == "4":
+            print("Помощь: 1 - список задач, 2 - добавить задачу, 3 - выход")
         else:
             print(get_error_message())
 
 if __name__ == "__main__":
     run_menu()
+
+
+
+
+
