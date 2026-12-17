@@ -2,7 +2,7 @@ def get_greeting():
     return "Добро пожаловать в менеджер задач!"
 
 def get_error_message():
-    return "Ошибка: неверный ввод. Введите число от 1 до 3."
+    return "Ошибка: неверный ввод.  пожалуйста Введите число от 1 до 4."
 
 def get_menu():
     return (
