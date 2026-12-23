@@ -1,0 +1,15 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>XSS demo</title></head>
+<body>
+  <input id="inp" placeholder="Введите комментарий">
+  <button id="btn">Показать</button>
+  <div id="out"></div>
+  <script>
+    document.getElementById("btn").onclick = () => {
+      const text = document.getElementById("inp").value;
+      document.getElementById("out").textContent = text;
+    };
+  </script>
+</body>
+</html>
