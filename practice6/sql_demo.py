@@ -9,6 +9,6 @@ def safe_search(username):
     cur.execute("SELECT name FROM users WHERE name = ?", (username,))
     return cur.fetchall()
 
-print("Поиск Алиса:", safe_search("Алиса"))
-print("Поиск Неизвестный:", safe_search("Неизвестный"))
+print("Поиск 'Алиса':", safe_search("Алиса"))
+print("Поиск 'Неизвестный':", safe_search("Неизвестный"))
 print("Попытка инъекции:", safe_search("' OR '1'='1"))

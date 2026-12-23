@@ -1,13 +1,19 @@
 ﻿<!DOCTYPE html>
 <html lang="ru">
-<head><meta charset="UTF-8"><title>XSS demo</title></head>
+<head>
+  <meta charset="UTF-8">
+  <title>Безопасный вывод текста (XSS demo)</title>
+</head>
 <body>
-  <input id="inp" placeholder="Введите комментарий">
+  <h1>Проверка защиты от XSS</h1>
+  <input id="inp" placeholder="Введите комментарий" size="40">
   <button id="btn">Показать</button>
-  <div id="out"></div>
+  <div id="out" style="margin-top:10px; padding:8px; border:1px solid #ccc;"></div>
+
   <script>
     document.getElementById("btn").onclick = () => {
       const text = document.getElementById("inp").value;
+      // Безопасный вывод: textContent не интерпретирует HTML и скрипты
       document.getElementById("out").textContent = text;
     };
   </script>
