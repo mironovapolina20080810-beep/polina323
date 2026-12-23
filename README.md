@@ -23,6 +23,7 @@
 git clone https://github.com/mironovapolina20080810-beep/polina323.git
 cd polina323
 ## Документация
+- [Сайт документации](https://mironovapolina20080810-beep.github.io/polina323/)
 
 - [Инструкция по установке](docs/INSTALL.md)
 - [Руководство пользователя](docs/USER_GUIDE.md)
