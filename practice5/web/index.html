@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Список задач — учебная страница</title>
+</head>
+<body>
+  <h1>Список задач</h1>
+  <p>Консольная программа на Python для управления списком задач.</p>
+
+  <h2>Возможности</h2>
+  <ul>
+    <li>Показать задачи</li>
+    <li>Добавить задачу</li>
+    <li>Проверка пустой задачи</li>
+    <li>Меню и приветствие</li>
+    <li>Сообщение об ошибке</li>
+  </ul>
+
+  <button id="btn">Проверить соединение</button>
+  <pre id="result"></pre>
+
+  <script>
+    document.getElementById("btn").addEventListener("click", async () => {
+      const out = document.getElementById("result");
+      try {
+       const resp = await fetch("data.json");
+        out.textContent = "Статус: " + resp.status + "\n" + await resp.text();
+      } catch (e) {
+        out.textContent = "Ошибка: " + e.message;
+      }
+    });
+  </script>
+</body>
+</html>
